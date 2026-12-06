@@ -13,7 +13,7 @@ npm run docs:dev      # http://localhost:5173
 
 ```
 docs/
-  index.md        はじめに（資料と元データの説明）
+  index.md        はじめに
   purpose.md      教育の目的
   curriculum.md   カリキュラムまとめ
   issues.md       問題点（事実まとめ）
