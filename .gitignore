@@ -1,0 +1,8 @@
+node_modules/
+docs/.vitepress/cache/
+docs/.vitepress/dist/
+.DS_Store
+dev.log
+# 公開リポジトリに含めないもの
+source/
+docs/issues.md
